@@ -1,0 +1,24 @@
+# Runtime dependencies of the API (the image installs exactly this, plus CPU-only torch).
+
+# Web / API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.7
+pydantic-settings>=2.3
+
+# Database
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+pgvector>=0.3
+alembic>=1.13
+
+# Agent / LLM / MCP client
+langgraph>=1.0
+httpx>=0.27
+jsonschema>=4.20
+mcp>=2.0
+
+# RAG
+pypdf>=4.2
+sentence-transformers>=3.0

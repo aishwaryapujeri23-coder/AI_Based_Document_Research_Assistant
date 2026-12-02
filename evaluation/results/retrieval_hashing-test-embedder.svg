@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" role="img" aria-label="Retrieval (hashing-test-only)" font-family="sans-serif" font-size="13">
+<text x="8" y="22" font-size="15" font-weight="bold">Retrieval (hashing-test-only)</text>
+<text x="8" y="55">hit@1</text>
+<rect x="170" y="40" width="133.3" height="18" rx="3" fill="#2556d9"/>
+<text x="309.3" y="54">33%</text>
+<text x="8" y="81">hit@3</text>
+<rect x="170" y="66" width="226.7" height="18" rx="3" fill="#2556d9"/>
+<text x="402.7" y="80">57%</text>
+<text x="8" y="107">hit@5</text>
+<rect x="170" y="92" width="266.7" height="18" rx="3" fill="#2556d9"/>
+<text x="442.7" y="106">67%</text>
+<text x="8" y="133">page recall@5</text>
+<rect x="170" y="118" width="266.7" height="18" rx="3" fill="#2556d9"/>
+<text x="442.7" y="132">67%</text>
+</svg>

@@ -1,0 +1,8 @@
+# Runtime dependencies of the MCP tool server (it reuses backend/app for models, retrieval and embeddings).
+pydantic>=2.7
+pydantic-settings>=2.3
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+pgvector>=0.3
+mcp>=2.0
+sentence-transformers>=3.0

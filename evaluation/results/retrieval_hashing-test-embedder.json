@@ -1,0 +1,1678 @@
+{
+  "kind": "retrieval",
+  "run": {
+    "timestamp_utc": "2026-10-14T04:39:23+00:00",
+    "python": "3.12.3",
+    "dataset_sha256": "54c640dbd14fa9b9e1cea3ed1c6144cc08dec9d687a3e07cd3e9f038f0656fa4",
+    "n_questions": 37,
+    "embedder": {
+      "provider": "hashing",
+      "model": "hashing-test-only",
+      "dimension": 384
+    },
+    "chunking": {
+      "target_words": 200,
+      "max_words": 300,
+      "overlap_words": 40,
+      "min_words": 25
+    },
+    "evidence_min_score": 0.2,
+    "top_k": 5,
+    "retrieval_questions": 30,
+    "unanswerable_questions": 3
+  },
+  "summary": {
+    "n": 30,
+    "hit@1": 0.3333333333333333,
+    "hit@3": 0.5666666666666667,
+    "hit@5": 0.6666666666666666,
+    "rr": 0.455,
+    "page_recall@5": 0.6666666666666666,
+    "precision@5": 0.14
+  },
+  "by_category": {
+    "comparison": {
+      "n": 3,
+      "hit@1": 0.3333333333333333,
+      "hit@3": 0.3333333333333333,
+      "hit@5": 0.3333333333333333,
+      "rr": 0.3333333333333333,
+      "page_recall@5": 0.3333333333333333,
+      "precision@5": 0.13333333333333333
+    },
+    "factual": {
+      "n": 10,
+      "hit@1": 0.5,
+      "hit@3": 0.8,
+      "hit@5": 0.9,
+      "rr": 0.6583333333333333,
+      "page_recall@5": 0.9,
+      "precision@5": 0.18
+    },
+    "metadata": {
+      "n": 2,
+      "hit@1": 0.5,
+      "hit@3": 0.5,
+      "hit@5": 0.5,
+      "rr": 0.5,
+      "page_recall@5": 0.5,
+      "precision@5": 0.1
+    },
+    "multi_step": {
+      "n": 9,
+      "hit@1": 0.2222222222222222,
+      "hit@3": 0.4444444444444444,
+      "hit@5": 0.5555555555555556,
+      "rr": 0.337037037037037,
+      "page_recall@5": 0.5555555555555556,
+      "precision@5": 0.1111111111111111
+    },
+    "summarization": {
+      "n": 3,
+      "hit@1": 0.3333333333333333,
+      "hit@3": 0.3333333333333333,
+      "hit@5": 0.6666666666666666,
+      "rr": 0.39999999999999997,
+      "page_recall@5": 0.6666666666666666,
+      "precision@5": 0.13333333333333333
+    },
+    "table_column": {
+      "n": 3,
+      "hit@1": 0.0,
+      "hit@3": 0.6666666666666666,
+      "hit@5": 0.6666666666666666,
+      "rr": 0.27777777777777773,
+      "page_recall@5": 0.6666666666666666,
+      "precision@5": 0.13333333333333333
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.0,
+      "answerable_pass_rate": 0.6666666666666666,
+      "unanswerable_refusal_rate": 0.0,
+      "balanced": 0.3333333333333333
+    },
+    {
+      "threshold": 0.05,
+      "answerable_pass_rate": 0.6666666666666666,
+      "unanswerable_refusal_rate": 0.0,
+      "balanced": 0.3333333333333333
+    },
+    {
+      "threshold": 0.1,
+      "answerable_pass_rate": 0.6,
+      "unanswerable_refusal_rate": 0.0,
+      "balanced": 0.3
+    },
+    {
+      "threshold": 0.15,
+      "answerable_pass_rate": 0.43333333333333335,
+      "unanswerable_refusal_rate": 0.3333333333333333,
+      "balanced": 0.3833333333333333
+    },
+    {
+      "threshold": 0.2,
+      "answerable_pass_rate": 0.3333333333333333,
+      "unanswerable_refusal_rate": 0.3333333333333333,
+      "balanced": 0.3333333333333333
+    },
+    {
+      "threshold": 0.25,
+      "answerable_pass_rate": 0.23333333333333334,
+      "unanswerable_refusal_rate": 0.6666666666666666,
+      "balanced": 0.44999999999999996
+    },
+    {
+      "threshold": 0.3,
+      "answerable_pass_rate": 0.1,
+      "unanswerable_refusal_rate": 1.0,
+      "balanced": 0.55
+    },
+    {
+      "threshold": 0.35,
+      "answerable_pass_rate": 0.0,
+      "unanswerable_refusal_rate": 1.0,
+      "balanced": 0.5
+    },
+    {
+      "threshold": 0.4,
+      "answerable_pass_rate": 0.0,
+      "unanswerable_refusal_rate": 1.0,
+      "balanced": 0.5
+    },
+    {
+      "threshold": 0.45,
+      "answerable_pass_rate": 0.0,
+      "unanswerable_refusal_rate": 1.0,
+      "balanced": 0.5
+    },
+    {
+      "threshold": 0.5,
+      "answerable_pass_rate": 0.0,
+      "unanswerable_refusal_rate": 1.0,
+      "balanced": 0.5
+    },
+    {
+      "threshold": 0.55,
+      "answerable_pass_rate": 0.0,
+      "unanswerable_refusal_rate": 1.0,
+      "balanced": 0.5
+    },
+    {
+      "threshold": 0.6,
+      "answerable_pass_rate": 0.0,
+      "unanswerable_refusal_rate": 1.0,
+      "balanced": 0.5
+    }
+  ],
+  "unanswerable_top_scores": [
+    0.233,
+    0.2955,
+    0.1485
+  ],
+  "misses": [
+    {
+      "id": "f01",
+      "question": "What was Helios Dynamics' revenue in fiscal 2025?",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.3468,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2801,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 1,
+          "score": 0.2628,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "question": "What was free cash flow in fiscal 2025?",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2955,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.1723,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.1374,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "s01",
+      "question": "What are the major risks mentioned in the FY2025 annual report?",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.0777,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 4,
+          "score": 0.0595,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 6,
+          "score": 0.0488,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "c01",
+      "question": "Compare revenue between fiscal 2025 and fiscal 2024.",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.4339,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2914,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 3,
+          "score": 0.2696,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "question": "Compare the number of employees reported in the FY2025 and FY2024 annual reports.",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 4,
+          "score": 0.1189,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 4,
+          "score": 0.0915,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.0792,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m01",
+      "question": "What was the percentage growth in revenue from fiscal 2024 to fiscal 2025?",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.4075,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2737,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 4,
+          "score": 0.2,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m03",
+      "question": "What was the operating margin in fiscal 2025?",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.3267,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.1734,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.171,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m05",
+      "question": "By what percentage did net income grow from fiscal 2024 to fiscal 2025?",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.3212,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2354,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.2092,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m06",
+      "question": "According to the FY2024 report, how fast did revenue grow in fiscal 2024 versus fiscal 2023, in percent?",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.2193,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2172,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2156,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "question": "On which page does the FY2024 report discuss the outlook?",
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 5,
+          "score": 0.1337,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.1138,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 1,
+          "score": 0.1093,
+          "relevant": false
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "f01",
+      "category": "factual",
+      "question": "What was Helios Dynamics' revenue in fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.3468,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.3468,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2801,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 1,
+          "score": 0.2628,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "category": "factual",
+      "question": "What was net income in fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.5,
+      "first_relevant_rank": 2,
+      "top_score": 0.2801,
+      "best_relevant_score": 0.1658,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2801,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 2,
+          "score": 0.1658,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.1429,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "category": "factual",
+      "question": "How many people did the company employ at the end of fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.3333333333333333,
+      "first_relevant_rank": 3,
+      "top_score": 0.3057,
+      "best_relevant_score": 0.1893,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.3057,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 6,
+          "score": 0.2135,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.1893,
+          "relevant": true
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "category": "factual",
+      "question": "How many manufacturing facilities did Helios operate at the end of fiscal 2025?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.2984,
+      "best_relevant_score": 0.2984,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.2984,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 6,
+          "score": 0.2424,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.1927,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "category": "factual",
+      "question": "What was diluted earnings per share in fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.25,
+      "first_relevant_rank": 4,
+      "top_score": 0.1723,
+      "best_relevant_score": 0.12,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.1723,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.1689,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 6,
+          "score": 0.1593,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "f06",
+      "category": "factual",
+      "question": "How much cash and cash equivalents did the company have at the end of fiscal 2025?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.269,
+      "best_relevant_score": 0.269,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 6,
+          "score": 0.269,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.2238,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2139,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "f07",
+      "category": "factual",
+      "question": "What revenue guidance did management give for fiscal 2026?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.3444,
+      "best_relevant_score": 0.3444,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.3444,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.1446,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 3,
+          "score": 0.1225,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "f08",
+      "category": "factual",
+      "question": "Where is the company headquartered?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.1278,
+      "best_relevant_score": 0.1278,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.1278,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.0776,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.0626,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "f09",
+      "category": "factual",
+      "question": "How many independent non-executive directors are on the Board?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.3015,
+      "best_relevant_score": 0.3015,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.3015,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 5,
+          "score": 0.0727,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 3,
+          "score": 0.0696,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "category": "factual",
+      "question": "Which country got a new Helios facility in fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.5,
+      "first_relevant_rank": 2,
+      "top_score": 0.2892,
+      "best_relevant_score": 0.2239,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2892,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.2239,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.1854,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "t01",
+      "category": "table_column",
+      "question": "According to the FY2025 annual report, what was net income in fiscal 2024?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.5,
+      "first_relevant_rank": 2,
+      "top_score": 0.1658,
+      "best_relevant_score": 0.1207,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.1658,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 2,
+          "score": 0.1207,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 3,
+          "score": 0.1151,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "category": "table_column",
+      "question": "What was Industrial segment revenue in fiscal 2024, according to the FY2025 annual report?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.3333333333333333,
+      "first_relevant_rank": 3,
+      "top_score": 0.2178,
+      "best_relevant_score": 0.1588,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 3,
+          "score": 0.2178,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.183,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 3,
+          "score": 0.1588,
+          "relevant": true
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "category": "table_column",
+      "question": "What was free cash flow in fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.2955,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2955,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.1723,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.1374,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "s01",
+      "category": "summarization",
+      "question": "What are the major risks mentioned in the FY2025 annual report?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.0777,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.0777,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 4,
+          "score": 0.0595,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 6,
+          "score": 0.0488,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "category": "summarization",
+      "question": "Summarise the company's outlook for fiscal 2026.",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.2784,
+      "best_relevant_score": 0.2784,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2784,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.1569,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.1292,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "category": "summarization",
+      "question": "What does the FY2025 report say about liquidity and debt?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.2,
+      "first_relevant_rank": 5,
+      "top_score": 0.1037,
+      "best_relevant_score": 0.0682,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 5,
+          "score": 0.1037,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.0883,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 4,
+          "score": 0.083,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "c01",
+      "category": "comparison",
+      "question": "Compare revenue between fiscal 2025 and fiscal 2024.",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.4339,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.4339,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2914,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 3,
+          "score": 0.2696,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "category": "comparison",
+      "question": "Compare the number of employees reported in the FY2025 and FY2024 annual reports.",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.1189,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 4,
+          "score": 0.1189,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 4,
+          "score": 0.0915,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.0792,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "category": "comparison",
+      "question": "How did the number of manufacturing facilities change between the FY2024 and FY2025 reports?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 0.5,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 0.5,
+      "hit@5": true,
+      "precision@5": 0.4,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.1262,
+      "best_relevant_score": 0.1262,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.1262,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 5,
+          "score": 0.1169,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 2,
+          "score": 0.0965,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "category": "multi_step",
+      "question": "Which segment grew the most in absolute revenue between fiscal 2024 and fiscal 2025, and by how much?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.3333333333333333,
+      "first_relevant_rank": 3,
+      "top_score": 0.338,
+      "best_relevant_score": 0.2428,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.338,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 3,
+          "score": 0.2468,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 3,
+          "score": 0.2428,
+          "relevant": true
+        }
+      ]
+    },
+    {
+      "id": "m01",
+      "category": "multi_step",
+      "question": "What was the percentage growth in revenue from fiscal 2024 to fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.4075,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.4075,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2737,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 4,
+          "score": 0.2,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m02",
+      "category": "multi_step",
+      "question": "What was the net profit margin in fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.2,
+      "first_relevant_rank": 5,
+      "top_score": 0.2111,
+      "best_relevant_score": 0.09,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2111,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.1307,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 8,
+          "score": 0.1292,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m03",
+      "category": "multi_step",
+      "question": "What was the operating margin in fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.3267,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.3267,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 1,
+          "score": 0.1734,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.171,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m04",
+      "category": "multi_step",
+      "question": "What share of fiscal 2025 revenue came from the Automotive segment?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.3376,
+      "best_relevant_score": 0.3376,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 3,
+          "score": 0.3376,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 3,
+          "score": 0.3186,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2892,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m05",
+      "category": "multi_step",
+      "question": "By what percentage did net income grow from fiscal 2024 to fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.3212,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.3212,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2354,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.2092,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m06",
+      "category": "multi_step",
+      "question": "According to the FY2024 report, how fast did revenue grow in fiscal 2024 versus fiscal 2023, in percent?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.2193,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.2193,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.2172,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2156,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m07",
+      "category": "multi_step",
+      "question": "Free cash flow was what percentage of net income in fiscal 2025?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.2413,
+      "best_relevant_score": 0.2413,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 2,
+          "score": 0.2413,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.2377,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 2,
+          "score": 0.2035,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "m08",
+      "category": "multi_step",
+      "question": "What was net debt (total debt minus cash) at the end of fiscal 2025?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 0.5,
+      "first_relevant_rank": 2,
+      "top_score": 0.2736,
+      "best_relevant_score": 0.269,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 5,
+          "score": 0.2736,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 6,
+          "score": 0.269,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 6,
+          "score": 0.1528,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "d01",
+      "category": "metadata",
+      "question": "Which section of the FY2025 report discusses risk factors, and on which page?",
+      "hit@1": true,
+      "precision@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": true,
+      "precision@3": 0.3333333333333333,
+      "page_recall@3": 1.0,
+      "hit@5": true,
+      "precision@5": 0.2,
+      "page_recall@5": 1.0,
+      "rr": 1.0,
+      "first_relevant_rank": 1,
+      "top_score": 0.1135,
+      "best_relevant_score": 0.1135,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 4,
+          "score": 0.1135,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 4,
+          "score": 0.0984,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 5,
+          "score": 0.0737,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "category": "metadata",
+      "question": "On which page does the FY2024 report discuss the outlook?",
+      "hit@1": false,
+      "precision@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": false,
+      "precision@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": false,
+      "precision@5": 0.0,
+      "page_recall@5": 0.0,
+      "rr": 0.0,
+      "first_relevant_rank": null,
+      "top_score": 0.1337,
+      "best_relevant_score": null,
+      "top_results": [
+        {
+          "rank": 1,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 5,
+          "score": 0.1337,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "document": "Helios_Dynamics_Annual_Report_FY2025.pdf",
+          "page": 7,
+          "score": 0.1138,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "document": "Helios_Dynamics_Annual_Report_FY2024.pdf",
+          "page": 1,
+          "score": 0.1093,
+          "relevant": false
+        }
+      ]
+    }
+  ]
+}
